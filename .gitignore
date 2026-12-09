@@ -1,0 +1,14 @@
+# Compiled output and Maven build artifacts
+target/
+*.jar
+*.war
+*.class
+
+# IDE and OS files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db

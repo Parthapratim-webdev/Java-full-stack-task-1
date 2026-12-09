@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Maincrafts — Building Digital Experiences That Matter. Modern web development, software engineering, UI/UX design, and digital solutions." />
+    <title>MAINCRAFTS | Building Digital Experiences That Matter</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand" aria-label="Maincrafts Home">
+                <img src="assets/logo.svg" alt="Maincrafts Logo" class="brand-logo" width="36" height="36" />
+                <span class="brand-text">MAINCRAFTS</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-primary nav-cta">Start a Project</a>
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu"
+                >
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-menu" id="mobileMenu" hidden>
+            <div class="container mobile-menu-inner">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#services" class="mobile-link">Services</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+                <a href="#contact" class="btn btn-primary mobile-cta">Start a Project</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-glow" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="eyebrow-badge">
+                        <span class="badge-dot" aria-hidden="true"></span>
+                        <span>Technology &amp; Software Engineering</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Building Digital Experiences <span class="gradient-text">That Matter</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        We transform innovative ideas into powerful digital solutions through modern technology, creativity, and engineering excellence.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-primary btn-lg">
+                            <span>Explore Our Services</span>
+                            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-outline btn-lg">Contact Us</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M16.667 5.833 7.5 15l-4.167-4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Full-Stack Architecture</span>
+                        </div>
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M16.667 5.833 7.5 15l-4.167-4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Responsive UI/UX Craft</span>
+                        </div>
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M16.667 5.833 7.5 15l-4.167-4.167" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Cloud-Ready Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modern Technology Visual -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="tech-canvas">
+                        <div class="tech-window">
+                            <div class="window-header">
+                                <div class="window-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <span class="window-title">maincrafts-platform / architecture.java</span>
+                                <span class="window-badge">LIVE</span>
+                            </div>
+                            <div class="window-body">
+                                <div class="code-lines">
+                                    <div class="code-line"><span class="kw">@RestController</span></div>
+                                    <div class="code-line"><span class="kw">public class</span> <span class="cls">DigitalCraftEngine</span> {</div>
+                                    <div class="code-line indent-1"><span class="kw">private final</span> <span class="cls">ExperiencePipeline</span> pipeline;</div>
+                                    <div class="code-line indent-1"><span class="kw">public</span> <span class="fn">Solution</span> build(<span class="cls">Vision</span> idea) {</div>
+                                    <div class="code-line indent-2"><span class="kw">return</span> pipeline.design()</div>
+                                    <div class="code-line indent-3">.engineer(<span class="str">"Java + Spring Boot"</span>)</div>
+                                    <div class="code-line indent-3">.deliver(<span class="str">"Scalable Impact"</span>);</div>
+                                    <div class="code-line indent-1">}</div>
+                                    <div class="code-line">}</div>
+                                </div>
+
+                                <div class="metrics-strip">
+                                    <div class="metric-box">
+                                        <span class="metric-label">Architecture</span>
+                                        <span class="metric-value">Spring Boot 3</span>
+                                    </div>
+                                    <div class="metric-box">
+                                        <span class="metric-label">Performance</span>
+                                        <span class="metric-value">Sub-50ms API</span>
+                                    </div>
+                                    <div class="metric-box">
+                                        <span class="metric-label">Experience</span>
+                                        <span class="metric-value">Responsive UI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="floating-card floating-card-top">
+                            <div class="floating-icon indigo">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="floating-title">Modular Stack</div>
+                                <div class="floating-sub">Clean APIs &amp; Frontend</div>
+                            </div>
+                        </div>
+
+                        <div class="floating-card floating-card-bottom">
+                            <div class="floating-icon cyan">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="floating-title">Production Ready</div>
+                                <div class="floating-sub">Verified Reliability</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-tag">About Maincrafts</span>
+                    <h2 class="section-title">Who We Are</h2>
+                    <p class="section-description">
+                        Maincrafts is a technology-focused company dedicated to creating modern digital experiences and innovative software solutions.
+                    </p>
+                </div>
+
+                <div class="about-intro-banner">
+                    <div class="about-intro-text">
+                        <h3>Engineering clarity into every digital product</h3>
+                        <p>
+                            At Maincrafts, we bridge thoughtful design and dependable software engineering. Whether launching a high-converting web platform or building resilient backend services, our team focuses on clean architecture, speed, and measurable value for growing businesses.
+                        </p>
+                    </div>
+                    <div class="about-pillars">
+                        <div class="pillar-stat">
+                            <span class="pillar-tag">01</span>
+                            <span class="pillar-name">Clean Codebases</span>
+                        </div>
+                        <div class="pillar-stat">
+                            <span class="pillar-tag">02</span>
+                            <span class="pillar-name">Human-Centered UX</span>
+                        </div>
+                        <div class="pillar-stat">
+                            <span class="pillar-tag">03</span>
+                            <span class="pillar-name">Reliable Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cards-grid">
+                    <article class="about-card reveal">
+                        <div class="card-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Engineering Excellence</h3>
+                        <p>
+                            We write structured, maintainable software grounded in modern Java, web standards, and scalable system design.
+                        </p>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <div class="card-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Technology-Focused Design</h3>
+                        <p>
+                            Every interface is crafted to feel crisp, responsive, and effortless across desktop, tablet, and mobile devices.
+                        </p>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <div class="card-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Purposeful Innovation</h3>
+                        <p>
+                            We turn complex business workflows into streamlined digital products built for long-term adaptability.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services-section" id="services">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-tag">Our Services</span>
+                    <h2 class="section-title">Solutions Tailored for Digital Growth</h2>
+                    <p class="section-description">
+                        From responsive websites to custom enterprise software, we deliver end-to-end capabilities built for modern teams.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Building modern, responsive, and scalable websites.</p>
+                        <span class="service-link">
+                            <span>Learn more</span>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>Developing reliable and efficient software solutions.</p>
+                        <span class="service-link">
+                            <span>Learn more</span>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zm10 4v-4a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Creating beautiful and user-friendly digital experiences.</p>
+                        <span class="service-link">
+                            <span>Learn more</span>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Digital Solutions</h3>
+                        <p>Transforming business ideas into technology-driven solutions.</p>
+                        <span class="service-link">
+                            <span>Learn more</span>
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="section why-section" id="why-choose-us">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">Built on Craft, Speed, and Reliability</h2>
+                    <p class="section-description">
+                        We combine modern engineering discipline with user-first design to deliver digital products you can rely on.
+                    </p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-badge">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Modern Technology</h3>
+                        <p>Built with proven frameworks, clean web standards, and scalable backend architecture ready for tomorrow's demands.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-badge">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Professional Development</h3>
+                        <p>Structured, readable, and thoroughly validated full-stack code following industry engineering best practices.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-badge">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>User-Friendly Solutions</h3>
+                        <p>Intuitive navigation, accessible interactions, and thoughtful feedback loops designed around real user needs.</p>
+                    </div>
+
+                    <div class="why-card reveal">
+                        <div class="why-badge">
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Quality and Performance</h3>
+                        <p>Fast response times, responsive layouts across every viewport, and dependable end-to-end execution.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Contact Us</span>
+                    <h2 class="section-title">Let's Start a Conversation</h2>
+                    <p class="contact-description">
+                        Have a project in mind or want to know more about our services? Send us a message.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-card">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="detail-label">Email Us</div>
+                                <a href="mailto:hr@maincrafts.com" class="detail-value">hr@maincrafts.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-card">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="detail-label">Official Website</div>
+                                <a href="http://www.maincrafts.com" target="_blank" rel="noopener noreferrer" class="detail-value">www.maincrafts.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">
+                                Full Name <span class="required-mark" aria-hidden="true">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                class="form-control"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required
+                                maxlength="100"
+                            />
+                            <span class="field-error" id="nameError" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                Email Address <span class="required-mark" aria-hidden="true">*</span>
+                            </label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-control"
+                                placeholder="you@example.com"
+                                autocomplete="email"
+                                required
+                                maxlength="150"
+                            />
+                            <span class="field-error" id="emailError" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">
+                                Message <span class="required-mark" aria-hidden="true">*</span>
+                            </label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                class="form-control form-textarea"
+                                rows="5"
+                                placeholder="Tell us about your project, timeline, or question..."
+                                required
+                                maxlength="2000"
+                            ></textarea>
+                            <span class="field-error" id="messageError" aria-live="polite"></span>
+                        </div>
+
+                        <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                        <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-submit">
+                            <span class="btn-spinner" id="btnSpinner" aria-hidden="true"></span>
+                            <span id="submitBtnText">Send Message</span>
+                            <svg class="btn-icon submit-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand-col">
+                <a href="#home" class="brand footer-brand">
+                    <img src="assets/logo.svg" alt="Maincrafts Logo" class="brand-logo" width="34" height="34" />
+                    <span class="brand-text">MAINCRAFTS</span>
+                </a>
+                <p class="footer-description">
+                    Maincrafts is a technology-focused company dedicated to creating modern digital experiences and innovative software solutions.
+                </p>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact-col">
+                <h4 class="footer-heading">Contact</h4>
+                <ul class="footer-links">
+                    <li>
+                        <a href="mailto:hr@maincrafts.com">hr@maincrafts.com</a>
+                    </li>
+                    <li>
+                        <a href="http://www.maincrafts.com" target="_blank" rel="noopener noreferrer">www.maincrafts.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; <span id="currentYear">2026</span> MAINCRAFTS. All rights reserved.</p>
+            <p class="footer-tagline">Crafted with Java, Spring Boot &amp; Modern Web Standards</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
